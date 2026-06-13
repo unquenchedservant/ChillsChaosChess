@@ -1,6 +1,4 @@
 # Chill's Chaos Chess
-*AI use Disclaimer: I've been programming for a decade pre-AI, albeit not well, with Python being my most comfortable language. I use AI to assist me, but I try to write as much as I can, and use more traditional sources of research first. AI is more of a scaffolding tool for me. The idea and rules are my own, the code is either written or understood by me. I wouldn't call it AI slop, and I hope you don't either*
-
 This came about because I enjoy messing with a coworker who has a chess board on his desk. 
 
 As of right now, the rules are very rudimentary written, until I can flesh them out more and make them prettier. 
@@ -26,3 +24,5 @@ Board is longer (wider gap between pawns), which will make sense when you get to
 
 ## Development
 This will be coded in Python using Pygame because it's just longer chess. If I enjoy the prototype, I might make a fancier looking version with animations and what have you, but when I say animations, think like... Bowling Alley animations...Like that Win98 cd-ROM late 90's game kinda animations. 
+
+*AI use Disclaimer: I've been programming for a decade pre-AI, albeit not well, with Python being my most comfortable language. I use AI to assist me, but I try to write as much as I can, and use more traditional sources of research first. AI is more of a scaffolding tool for me. The idea and rules are my own, the code is either written or understood by me. I wouldn't call it AI slop, and I hope you don't either*
